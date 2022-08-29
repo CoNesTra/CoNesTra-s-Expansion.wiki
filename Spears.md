@@ -17,8 +17,6 @@ They are directly in-between the stats of Swords and Axes, providing a slightly 
 |       Ruby Spear       |    7.75    |       1.25       |       750      |
 |     Sapphire Spear     |    7.75    |       1.25       |       750      |
 |       Topaz Spear      |    7.75    |       1.25       |       750      |
-|     Rose Gold Spear    |      8     |       1.25       |       900      |
 |      Diamond Spear     |      8     |        1.3       |      1561      |
 |     Brimstone Spear    |     8.5    |        1.3       |      1750      |
 |     Netherite Spear    |      9     |        1.3       |      2032      |
-| Gilded Netherite Spear |      9     |        1.3       |      2000      |
