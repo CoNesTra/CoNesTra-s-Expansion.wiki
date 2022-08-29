@@ -12,8 +12,8 @@ They are directly in-between the stats of Swords and Axes, providing a slightly 
 |  Crimson Spear  |     5.5    |        1.2       |       100      |
 |   Warped Spear  |     5.5    |        1.2       |       100      |
 |   Stone Spear   |      7     |        1.2       |       131      |
-|   Copper Spear  |    7.25    |        1.2       |       200      |
-|    Tin Spear    |    7.25    |        1.2       |       200      |
+|   Copper Spear  |      7     |        1.2       |       200      |
+|    Tin Spear    |      7     |        1.2       |       200      |
 |    Iron Spear   |     7.5    |       1.25       |       250      |
 |    Gold Spear   |     7.5    |         1        |       45       |
 |   Silver Spear  |     7.5    |         1        |       45       |
