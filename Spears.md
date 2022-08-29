@@ -18,5 +18,6 @@ They are directly in-between the stats of Swords and Axes, providing a slightly 
 |     Sapphire Spear     |    7.75    |       1.25       |       750      |
 |       Topaz Spear      |    7.75    |       1.25       |       750      |
 |      Diamond Spear     |      8     |        1.3       |      1561      |
+|      Obsidian Spear    |     7.5    |       1.25       |      2000      |
 |     Brimstone Spear    |     8.5    |        1.3       |      1750      |
 |     Netherite Spear    |      9     |        1.3       |      2032      |
