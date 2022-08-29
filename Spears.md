@@ -9,8 +9,8 @@ They are directly in-between the stats of Swords and Axes, providing a slightly 
 |      Copper Spear      |    7.25    |        1.2       |       175      |
 |        Tin Spear       |    7.25    |        1.2       |       175      |
 |       Iron Spear       |     7.5    |       1.25       |       250      |
-|       Gold Spear       |     7.5    |         1        |       45       |
-|      Silver Spear      |     7.5    |         1        |       45       |
+|       Gold Spear       |     7.5    |       1.3        |       45       |
+|      Silver Spear      |     7.5    |       1.3        |       45       |
 |     Platinum Spear     |      7     |       1.25       |       500      |
 |      Emerald Spear     |    7.75    |       1.25       |       750      |
 |     Amethyst Spear     |    7.75    |       1.25       |       750      |
